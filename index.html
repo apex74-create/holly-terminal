@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holly's Homepage — Apex Air Solutions</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #04060a; color: #dfe9f5;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    min-height: 100vh; padding: 40px 20px 56px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+  .kicker { font-size: 12px; letter-spacing: 4px; text-transform: uppercase; color: #22e6ff; }
+  #clock { color: #93a7bd; font-size: 14px; }
+  h1 { font-size: 40px; font-weight: 300; margin: 16px 0 6px; }
+  h1 strong { font-weight: 600; color: #fff; }
+  .sub { color: #93a7bd; font-size: 16px; margin-bottom: 28px; }
+  form.search { display: flex; gap: 10px; margin-bottom: 10px; }
+  form.search input[type="text"] {
+    flex: 1; font-size: 19px; padding: 16px 20px; border-radius: 999px;
+    border: 1px solid rgba(34,230,255,.45); background: rgba(255,255,255,.04);
+    color: #fff; outline: none; min-width: 0;
+  }
+  form.search input[type="text"]:focus { border-color: #22e6ff; background: rgba(34,230,255,.07); }
+  form.search button {
+    font-size: 17px; font-weight: 600; padding: 16px 28px; border-radius: 999px;
+    border: 1px solid rgba(34,230,255,.7); background: rgba(34,230,255,.14);
+    color: #bfefff; cursor: pointer;
+  }
+  form.search button:hover { background: rgba(34,230,255,.25); }
+  .searchnote { color: #5d7189; font-size: 13px; margin-bottom: 34px; }
+  h2 { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #93a7bd;
+       font-weight: 500; margin: 26px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  @media (max-width: 680px) { .grid { grid-template-columns: 1fr 1fr; } h1 { font-size: 32px; } }
+  @media (max-width: 440px) { .grid { grid-template-columns: 1fr; } }
+  a.tile, .tile {
+    display: block; text-decoration: none; color: inherit;
+    border: 1px solid rgba(147,167,189,.28); border-radius: 12px;
+    padding: 18px; background: rgba(255,255,255,.02);
+  }
+  a.tile:hover { border-color: rgba(34,230,255,.7); background: rgba(34,230,255,.06); }
+  .tile .name { font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 5px; }
+  .tile .what { font-size: 14px; color: #93a7bd; line-height: 1.5; }
+  .tile .where { font-size: 12.5px; color: #22e6ff; margin-top: 9px; word-break: break-all; }
+  .tile.soon { opacity: .62; } .tile.soon .where { color: #ffb52e; }
+  .status { margin-top: 34px; border: 1px solid rgba(82,255,94,.3); border-radius: 10px;
+    padding: 13px 18px; font-size: 14.5px; color: #c9ffd0; background: rgba(82,255,94,.04); }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+    background: #52ff5e; margin-right: 10px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(147,167,189,.2);
+    color: #5d7189; font-size: 13px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="kicker">Apex Air Solutions · Holly's Seat</div>
+    <div id="clock">—</div>
+  </div>
+  <h1>Welcome home, <strong>Holly</strong>.</h1>
+  <p class="sub">Your start page. Search from here, open your games and email from here.
+  Want something added or moved? Tell Anthony — this page changes easy.</p>
+
+  <form class="search" action="https://www.google.com/search" method="get" role="search">
+    <input type="text" name="q" placeholder="Search the web…" aria-label="Search the web" autofocus>
+    <button type="submit">Search</button>
+  </form>
+  <div class="searchnote">Fast search, front and center — type, hit Enter, done.</div>
+
+  <h2>Games</h2>
+  <div class="grid">
+    <a class="tile" href="http://galaga.apex-airsolutions.com">
+      <div class="name">Galaga Slots</div>
+      <div class="what">The house slots game. Plain link for now — the secure version of
+      this address is still being set up.</div>
+      <div class="where">galaga.apex-airsolutions.com</div>
+    </a>
+    <div class="tile soon">
+      <div class="name">The List</div>
+      <div class="what">Every house app in one place. It lives in the house Drive for now —
+      not linked from here yet. Ask Anthony and he'll point you at it.</div>
+      <div class="where">Not linked from here yet</div>
+    </div>
+    <div class="tile soon">
+      <div class="name">More games</div>
+      <div class="what">New house games land in this row as they're finished. Tell Anthony
+      what you like to play.</div>
+      <div class="where">Watch this space</div>
+    </div>
+  </div>
+
+  <h2>Email &amp; house doors</h2>
+  <div class="grid">
+    <a class="tile" href="https://mail.google.com">
+      <div class="name">Email</div>
+      <div class="what">Gmail — sign in with your own account.</div>
+      <div class="where">mail.google.com</div>
+    </a>
+    <a class="tile" href="https://tinyradr.com/forecast">
+      <div class="name">Weather Forecast</div>
+      <div class="what">The house prediction engine — tonight's sky and the frost call.</div>
+      <div class="where">tinyradr.com/forecast</div>
+    </a>
+    <a class="tile" href="https://tinyradr.com">
+      <div class="name">Tiny Radar</div>
+      <div class="what">Radar faces and the signal tools.</div>
+      <div class="where">tinyradr.com</div>
+    </a>
+    <a class="tile" href="https://isawauap.com">
+      <div class="name">I Saw A UAP</div>
+      <div class="what">Sightings, pictures, and the record.</div>
+      <div class="where">isawauap.com</div>
+    </a>
+    <a class="tile" href="https://www.youtube.com">
+      <div class="name">YouTube</div>
+      <div class="what">Videos — the house channel is @apexairguns74.</div>
+      <div class="where">youtube.com</div>
+    </a>
+    <div class="tile soon">
+      <div class="name">Your picks</div>
+      <div class="what">Sites you use every day belong here. Name them and they get tiles.</div>
+      <div class="where">Tell Anthony</div>
+    </div>
+  </div>
+
+  <div class="status"><span class="dot"></span>Seat online — you reached holly.apex-airsolutions.com.
+  This laptop is a terminal seat: screen and keys here, heavy work on the house serving layer.</div>
+
+  <footer>Your address: <strong>holly.apex-airsolutions.com</strong> — type it in any browser
+  and you land here. Set it as your browser's home page and it's the first thing you see.
+  If it ever won't load, check the Wi-Fi first, then tell Anthony what the screen says, word for word.
+  · Apex Air Solutions · Keep it simple.</footer>
+</div>
+<script>
+  function tick() {
+    var d = new Date();
+    document.getElementById('clock').textContent =
+      d.toLocaleDateString([], {weekday:'long', month:'long', day:'numeric'}) + ' · ' +
+      d.toLocaleTimeString([], {hour:'numeric', minute:'2-digit'});
+  }
+  tick(); setInterval(tick, 30000);
+</script>
+</body>
+</html>
